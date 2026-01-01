@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Seminar Digital & Komunitas 2026</title>
+
+    <!-- SEO -->
+    <meta name="description"
+        content="Website resmi Seminar Digital & Komunitas 2026. Informasi acara, jadwal, pembicara, dan pendaftaran peserta." />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Inter', sans-serif;
+            background: #f8fafc;
+            color: #0f172a;
+            line-height: 1.7;
+        }
+
+        header {
+            background: #0f172a;
+            color: white;
+            padding: 20px 0;
+        }
+
+        nav {
+            max-width: 1100px;
+            margin: auto;
+            padding: 0 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav a {
+            color: white;
+            margin-left: 20px;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #2563eb, #1e40af);
+            color: white;
+            text-align: center;
+            padding: 90px 20px;
+        }
+
+        .hero h1 {
+            font-size: 2.6rem;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            max-width: 700px;
+            margin: auto;
+            font-size: 1.1rem;
+            opacity: 0.95;
+        }
+
+        section {
+            max-width: 1100px;
+            margin: auto;
+            padding: 70px 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .section-title h2 {
+            font-size: 2rem;
+            margin-bottom: 10px;
+        }
+
+        .grid {
+            display: grid;
+            gap: 24px;
+        }
+
+        .grid-3 {
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        }
+
+        .card {
+            background: white;
+            padding: 24px;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+            text-align: center;
+        }
+
+        .schedule-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 12px 0;
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 14px 28px;
+            background: #2563eb;
+            color: white;
+            border-radius: 8px;
+            font-weight: 600;
+            text-decoration: none;
+        }
+
+        footer {
+            background: #020617;
+            color: #cbd5f5;
+            text-align: center;
+            padding: 40px 20px;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <nav>
+            <strong>EventKomunitas</strong>
+            <div>
+                <a href="#tentang">Tentang</a>
+                <a href="#jadwal">Jadwal</a>
+                <a href="#pembicara">Pembicara</a>
+                <a href="#daftar">Daftar</a>
+                <a href="#kontak">Kontak</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <div class="hero">
+        <h1>Seminar Digital & Komunitas 2026</h1>
+        <p>
+            Acara edukatif untuk komunitas, mahasiswa, dan umum
+            membahas teknologi, kreativitas, dan kolaborasi.
+        </p>
+        <a href="#daftar" class="btn">Daftar Sekarang</a>
+    </div>
+
+    <!-- TENTANG -->
+    <section id="tentang">
+        <div class="section-title">
+            <h2>Tentang Acara</h2>
+            <p>Kenapa acara ini penting untuk Anda</p>
+        </div>
+
+        <div class="card">
+            <p>
+                Seminar Digital & Komunitas 2026 adalah acara satu hari
+                yang menghadirkan pembicara berpengalaman untuk berbagi
+                wawasan, pengalaman, dan diskusi terbuka bersama peserta.
+            </p>
+        </div>
+    </section>
+
+    <!-- JADWAL -->
+    <section id="jadwal">
+        <div class="section-title">
+            <h2>Jadwal Acara</h2>
+            <p>Susunan kegiatan</p>
+        </div>
+
+        <div class="card">
+            <div class="schedule-item">
+                <span>09.00 – 10.00</span>
+                <strong>Pembukaan & Sambutan</strong>
+            </div>
+            <div class="schedule-item">
+                <span>10.00 – 12.00</span>
+                <strong>Sesi Materi Utama</strong>
+            </div>
+            <div class="schedule-item">
+                <span>13.00 – 15.00</span>
+                <strong>Diskusi & Tanya Jawab</strong>
+            </div>
+            <div class="schedule-item">
+                <span>15.00 – 16.00</span>
+                <strong>Penutupan</strong>
+            </div>
+        </div>
+    </section>
+
+    <!-- PEMBICARA -->
+    <section id="pembicara">
+        <div class="section-title">
+            <h2>Pembicara</h2>
+            <p>Narasumber acara</p>
+        </div>
+
+        <div class="grid grid-3">
+            <div class="card">
+                <h3>Ahmad Rizki</h3>
+                <p>Praktisi Digital</p>
+            </div>
+            <div class="card">
+                <h3>Budi Santoso</h3>
+                <p>Community Builder</p>
+            </div>
+            <div class="card">
+                <h3>Siti Rahma</h3>
+                <p>Public Speaker</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- PENDAFTARAN -->
+    <section id="daftar">
+        <div class="section-title">
+            <h2>Pendaftaran</h2>
+            <p>Ikuti acara ini</p>
+        </div>
+
+        <div class="card">
+            <p>
+                Untuk mengikuti acara ini, silakan daftar melalui tombol di bawah.
+                Informasi lengkap akan dikirim melalui WhatsApp atau email.
+            </p>
+            <a href="#" class="btn">Daftar via Google Form</a>
+        </div>
+    </section>
+
+    <!-- KONTAK -->
+    <section id="kontak">
+        <div class="section-title">
+            <h2>Kontak Panitia</h2>
+            <p>Hubungi kami</p>
+        </div>
+
+        <div class="card">
+            <p><strong>Email:</strong> event@komunitas.id</p>
+            <p><strong>WhatsApp:</strong> 08xxxxxxxxxx</p>
+            <p><strong>Instagram:</strong> @eventkomunitas</p>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        © 2026 EventKomunitas — Website Event
+    </footer>
+
+</body>
+
+</html>
